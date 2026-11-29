@@ -1,8 +1,16 @@
 # 扫码king (QRScanKing)
 
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/badge/Release-v1.0.1-brightgreen.svg)](https://github.com/Huigenp6/QRScanKing/releases)
+[![Platform](https://img.shields.io/badge/Platform-Android-green.svg)]()
+[![minSdk](https://img.shields.io/badge/minSdk-23-orange.svg)]()
+[![Language](https://img.shields.io/badge/Language-Kotlin-purple.svg)]()
+
 基于开源项目 [WeChatQRCode](https://github.com/jenly1314/WeChatQRCode) 二次开发的一款**完全离线**的中文二维码连续扫描 Android 应用。
 
 内置微信二维码识别引擎，识别速度快、精度高，无需联网，扫码结果本地保存，保护隐私。
+
+> 📥 **立即下载最新版 APK：[点击这里下载 v1.0.1](https://github.com/Huigenp6/QRScanKing/releases/download/v1.0.1/QRScanKing-v1.0.1.apk)**
 
 ## ✨ 功能特性
 
@@ -42,6 +50,10 @@
 
 > 本项目仅保留 `arm64-v8a` 架构，适配当前主流新手机。
 
+### 直接下载安装包
+
+不想自己编译？直接到 [Releases 页面](https://github.com/Huigenp6/QRScanKing/releases) 下载最新版 APK 安装即可。
+
 ## 📦 技术栈
 
 - **Kotlin**
@@ -50,6 +62,7 @@
 - **OpenCV**：图像处理
 - **Room**：本地数据库（KSP）
 - **ViewBinding + Activity**
+- **KSP**：注解处理
 
 ## 🙏 致谢
 
