@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">扫码king</string>
+
+    <!-- 扫码主页 -->
+    <string name="scanning">扫描中…</string>
+    <string name="paused">已暂停</string>
+    <string name="scanned_count">已扫 %1$d 个</string>
+    <string name="scanned_count_default">已扫 0 个</string>
+    <string name="scan_success">识别成功 %1$d 个</string>
+    <string name="gallery">相册识别</string>
+    <string name="pause">暂停</string>
+    <string name="continue_scan">继续</string>
+    <string name="history">历史记录</string>
+    <string name="settings">设置</string>
+
+    <!-- 相册识别 -->
+    <string name="gallery_success">识别成功 %1$d 个</string>
+    <string name="gallery_no_qrcode">未识别到二维码</string>
+    <string name="gallery_duplicate">二维码已存在（去重跳过）</string>
+    <string name="gallery_decode_fail">识别失败</string>
+
+    <!-- 详情页 -->
+    <string name="detail">扫码详情</string>
+    <string name="copy">复制</string>
+    <string name="share">分享</string>
+    <string name="open_url">打开网址</string>
+    <string name="delete">删除</string>
+    <string name="copied">已复制</string>
+    <string name="deleted">已删除</string>
+    <string name="record_not_found">记录不存在</string>
+    <string name="open_url_fail">无法打开网址</string>
+
+    <!-- 类型 -->
+    <string name="type_url">网址</string>
+    <string name="type_tel">电话</string>
+    <string name="type_wifi">Wi-Fi</string>
+    <string name="type_text">文本</string>
+    <string name="type_other">其他</string>
+
+    <!-- 历史记录页 -->
+    <string name="no_records">暂无扫码记录</string>
+
+    <!-- 设置页 -->
+    <string name="continuous_scan">连续扫码</string>
+    <string name="cooldown">重复过滤冷却时间</string>
+    <string name="cooldown_0">永久去重</string>
+    <string name="cooldown_3">3 秒</string>
+    <string name="cooldown_5">5 秒</string>
+    <string name="cooldown_30">30 秒</string>
+    <string name="vibrate">震动提示</string>
+    <string name="beep">声音提示</string>
+    <string name="auto_pause">扫码成功后自动暂停</string>
+    <string name="export_history">导出历史记录</string>
+    <string name="clear_history">清空历史记录</string>
+    <string name="clear_history_confirm">确定要清空所有扫码历史记录吗？此操作不可撤销。</string>
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="cleared">已清空</string>
+    <string name="export_success">导出成功</string>
+    <string name="export_fail">导出失败</string>
+    <string name="export_format_title">选择导出格式</string>
+    <string name="export_txt">导出为 TXT</string>
+    <string name="export_csv">导出为 CSV</string>
+    <string name="export_no_records">没有可导出的记录</string>
+    <string name="export_summary_title">扫码文本汇总</string>
+    <string name="summary_count">共 %1$d 条记录</string>
+    <string name="long_press_hint">长按上方文本可全选复制</string>
+    <string name="copy_all">复制全部</string>
+    <string name="about">关于</string>
+    <string name="about_title">扫码king</string>
+    <string name="about_content">基于开源项目 WeChatQRCode 二次开发\n\n项目 GitHub：https://github.com/jenly1314/WeChatQRCode\n\n微信二维码识别引擎（OpenCV 官方）：\nhttps://github.com/opencv/opencv_zoo/tree/main/models/qrcode_wechatqrcode\n\n感谢原作者 Jenly 及微信团队提供的二维码识别引擎。\n\n本应用在原有基础上新增了以下功能：\n· 连续自动扫码\n· 多码同屏识别\n· 扫码去重（可调冷却时间）\n· 本地历史记录（Room）\n· 一键复制 / 分享\n· 相册二维码识别\n· TXT / CSV 导出\n· 手电筒、震动提示\n\n完全离线运行，不上传任何数据。\n\nHuige开发 FA GDS专用\n\n项目源码：https://github.com/Huigenp6/QRScanKing</string>
+    <string name="dont_show_again">以后不再显示</string>
+    <string name="got_it">知道了</string>
+    <string name="version_info">版本 %1$s</string>
+    <string name="version_info_default">版本</string>
+    <string name="back">返回</string>
+    <string name="share_title">分享扫码内容</string>
+
+    <!-- 语言选择 -->
+    <string name="language">语言</string>
+    <string name="choose_language">选择语言 / Choose Language</string>
+    <string name="language_chinese">中文</string>
+    <string name="language_english">English</string>
+</resources>

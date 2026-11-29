@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# 构建产物
+build/
+app/build/
+app/release/
+
+# 大文件（不随源码上传）
+/gradle-8.13-bin.zip
+/GIF.gif
+*.apk
+
+# Project exclude paths
+/opencv/build/
+/opencv/build/intermediates/javac/debug/classes/

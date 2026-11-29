@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">ScanKing</string>
+
+    <!-- Scan home -->
+    <string name="scanning">Scanning…</string>
+    <string name="paused">Paused</string>
+    <string name="scanned_count">Scanned %1$d</string>
+    <string name="scanned_count_default">Scanned 0</string>
+    <string name="scan_success">Detected %1$d</string>
+    <string name="gallery">Gallery</string>
+    <string name="pause">Pause</string>
+    <string name="continue_scan">Continue</string>
+    <string name="history">History</string>
+    <string name="settings">Settings</string>
+
+    <!-- Gallery -->
+    <string name="gallery_success">Detected %1$d</string>
+    <string name="gallery_no_qrcode">No QR code found</string>
+    <string name="gallery_duplicate">QR code already exists (deduplicated)</string>
+    <string name="gallery_decode_fail">Decode failed</string>
+
+    <!-- Detail -->
+    <string name="detail">Scan Detail</string>
+    <string name="copy">Copy</string>
+    <string name="share">Share</string>
+    <string name="open_url">Open URL</string>
+    <string name="delete">Delete</string>
+    <string name="copied">Copied</string>
+    <string name="deleted">Deleted</string>
+    <string name="record_not_found">Record not found</string>
+    <string name="open_url_fail">Unable to open URL</string>
+
+    <!-- Types -->
+    <string name="type_url">URL</string>
+    <string name="type_tel">Phone</string>
+    <string name="type_wifi">Wi-Fi</string>
+    <string name="type_text">Text</string>
+    <string name="type_other">Other</string>
+
+    <!-- History -->
+    <string name="no_records">No scan records yet</string>
+
+    <!-- Settings -->
+    <string name="continuous_scan">Continuous scan</string>
+    <string name="cooldown">Deduplication cooldown</string>
+    <string name="cooldown_0">Permanent dedup</string>
+    <string name="cooldown_3">3 seconds</string>
+    <string name="cooldown_5">5 seconds</string>
+    <string name="cooldown_30">30 seconds</string>
+    <string name="vibrate">Vibration</string>
+    <string name="beep">Sound</string>
+    <string name="auto_pause">Auto-pause after scan</string>
+    <string name="export_history">Export history</string>
+    <string name="clear_history">Clear history</string>
+    <string name="clear_history_confirm">Are you sure you want to clear all scan history? This cannot be undone.</string>
+    <string name="confirm">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="cleared">Cleared</string>
+    <string name="export_success">Export succeeded</string>
+    <string name="export_fail">Export failed</string>
+    <string name="export_format_title">Select export format</string>
+    <string name="export_txt">Export as TXT</string>
+    <string name="export_csv">Export as CSV</string>
+    <string name="export_no_records">No records to export</string>
+    <string name="export_summary_title">Scan text summary</string>
+    <string name="summary_count">%1$d records</string>
+    <string name="long_press_hint">Long press the text above to select all and copy</string>
+    <string name="copy_all">Copy all</string>
+    <string name="about">About</string>
+    <string name="about_title">ScanKing</string>
+    <string name="about_content">Developed based on the open-source project WeChatQRCode\n\nProject GitHub: https://github.com/jenly1314/WeChatQRCode\n\nWeChat QR code recognition engine (OpenCV official):\nhttps://github.com/opencv/opencv_zoo/tree/main/models/qrcode_wechatqrcode\n\nThanks to the original author Jenly and the WeChat team for the QR code recognition engine.\n\nFeatures added on top of the original project:\n· Continuous auto-scanning\n· Multi-code detection in one frame\n· Scan deduplication (adjustable cooldown)\n· Local history (Room)\n· One-tap copy / share\n· Gallery QR code recognition\n· TXT / CSV export\n· Flashlight and vibration\n\nRuns fully offline. No data is uploaded.\n\nHuige开发 FA GDS专用\n\nSource: https://github.com/Huigenp6/QRScanKing</string>
+    <string name="dont_show_again">Don\'t show again</string>
+    <string name="got_it">Got it</string>
+    <string name="version_info">Version %1$s</string>
+    <string name="version_info_default">Version</string>
+    <string name="back">Back</string>
+    <string name="share_title">Share scan content</string>
+
+    <!-- Language -->
+    <string name="language">Language</string>
+    <string name="choose_language">选择语言 / Choose Language</string>
+    <string name="language_chinese">中文</string>
+    <string name="language_english">English</string>
+</resources>
