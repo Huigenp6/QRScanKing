@@ -8,7 +8,9 @@
 
 基于开源项目 [WeChatQRCode](https://github.com/jenly1314/WeChatQRCode) 二次开发的一款**完全离线**的中文二维码连续扫描 Android 应用。
 
-内置微信二维码识别引擎，识别速度快、精度高，无需联网，扫码结果本地保存，保护隐私。
+内置微信二维码识别引擎，识别速度快、精度高，无需联网，扫码结果本地保存，保护隐私，一键复制，适用于连续扫码文本记录。
+
+FA GDS Team
 
 > 📥 **立即下载最新版 APK：[点击这里下载 v1.0.1](https://github.com/Huigenp6/QRScanKing/releases/download/v1.0.1/QRScanKing-v1.0.1.apk)**
 
@@ -72,7 +74,3 @@
 ## 📄 许可证
 
 本项目沿用原项目的 [Apache License 2.0](LICENSE) 开源协议。
-
----
-
-Huige开发 FA GDS专用
