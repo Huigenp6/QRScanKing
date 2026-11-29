@@ -29,6 +29,12 @@ android {
         buildConfig = true
     }
 
+    signingConfigs {
+        getByName("debug") {
+            // 复用 debug 签名，保证 release APK 可直接安装
+        }
+    }
+
     buildTypes {
         getByName("release") {
             isMinifyEnabled = false
@@ -36,6 +42,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
+            signingConfig = signingConfigs.getByName("debug")
         }
     }
 
