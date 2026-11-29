@@ -20,7 +20,9 @@
 
 ## 📱 截图
 
-（待补充）
+| 扫码主页 | 文本汇总导出 | 设置页 |
+|:---:|:---:|:---:|
+| <img src="screenshots/1_scan_home.png" width="240"> | <img src="screenshots/2_summary_export.jpg" width="240"> | <img src="screenshots/3_settings.jpg" width="240"> |
 
 ## 🛠️ 构建
 
