@@ -68,7 +68,7 @@
     <string name="copy_all">复制全部</string>
     <string name="about">关于</string>
     <string name="about_title">扫码king</string>
-    <string name="about_content">基于开源项目 WeChatQRCode 二次开发\n\n项目 GitHub：https://github.com/jenly1314/WeChatQRCode\n\n微信二维码识别引擎（OpenCV 官方）：\nhttps://github.com/opencv/opencv_zoo/tree/main/models/qrcode_wechatqrcode\n\n感谢原作者 Jenly 及微信团队提供的二维码识别引擎。\n\n本应用在原有基础上新增了以下功能：\n· 连续自动扫码\n· 多码同屏识别\n· 扫码去重（可调冷却时间）\n· 本地历史记录（Room）\n· 一键复制 / 分享\n· 相册二维码识别\n· TXT / CSV 导出\n· 手电筒、震动提示\n\n完全离线运行，不上传任何数据。\n\n项目源码：https://github.com/Huigenp6/QRScanKing</string>
+    <string name="about_content">基于开源项目 WeChatQRCode 二次开发\n\n项目 GitHub：https://github.com/jenly1314/WeChatQRCode\n\n微信二维码识别引擎（OpenCV 官方）：\nhttps://github.com/opencv/opencv_zoo/tree/main/models/qrcode_wechatqrcode\n\n感谢原作者 Jenly 及微信团队提供的二维码识别引擎。\n\n本应用在原有基础上新增了以下功能：\n· 连续自动扫码\n· 多码同屏识别\n· 扫码去重（可调冷却时间）\n· 本地历史记录（Room）\n· 一键复制 / 分享\n· 相册二维码识别\n· TXT / CSV 导出\n· 手电筒、震动提示\n\n完全离线运行，不上传任何数据。\n\nHuige开发 FA GDS专用\n\n项目源码：https://github.com/Huigenp6/QRScanKing</string>
     <string name="dont_show_again">以后不再显示</string>
     <string name="got_it">知道了</string>
     <string name="version_info">版本 %1$s</string>
